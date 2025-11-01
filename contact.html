@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlantHub — Indoor Plants & Essentials</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="./project.css">
+
+<script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+</script>
+<script type="text/javascript">
+   (function(){
+      emailjs.init({
+        publicKey: "gEMccHReJFU8aD1PY",
+      });
+   })();
+</script>
+</head>
+<body>
+        <header>
+        <nav class="navbar navbar-expand-lg fixed-top">
+            <div class="container-fluid">
+                <a class="navbar-brand active" aria-current="page" href="./project.html#hub" id="logo"><i
+                        class="fa-solid fa-seedling"></i>
+                    <strong>PlantHub</strong></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0 mx-auto">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="./project.html#hub" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Plants
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="./plants.html#indoor">Indoor plants</a></li>
+                                <li><a class="dropdown-item" href="./plants.html#succulent">Succulent</a></li>
+                                <li><a class="dropdown-item" href="./plants.html#succulent">Cactus</a></li>
+                                <li><a class="dropdown-item" href="./plants.html#hanging">Hanging</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Pots
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="./pots.html#ceramic">Ceramic</a></li>
+                                <li><a class="dropdown-item" href="./pots.html#plastic">Self-watering</a></li>
+                                <li><a class="dropdown-item" href="./pots.html#plastic">Plastic</a></li>
+                                <li><a class="dropdown-item" href="./pots.html#tray">Hanging</a></li>
+                                <li><a class="dropdown-item" href="./pots.html#tray">tray</a></li>
+
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Decor
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="./decor.html#mini">Miniatures</a></li>
+                                <li><a class="dropdown-item" href="./decor.html#pebbles">Pebbles</a></li>
+                                <li><a class="dropdown-item" href="./decor.html#stand">Stands</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./contact.html">Bulk gifting</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./about.html">About us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./login.html"><i class="fa-regular fa-circle-user"></i></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+        <section class="contactcover text-center">
+        <div class="container">
+            <div class="overlay mx-auto">
+                    <form action="" id="formcontact" onsubmit="sendEmail(event)">
+        <h3>Contact / Bulk Orders</h3>
+        <h5>Fill out the form below, and our team will get in touch with you</h5>
+        <input type="text" name="name" id="name" placeholder="Name"> <br>
+                <span class="error" id="nameerror"></span> <br>
+        <input type="email" name="email" id="email" placeholder="Email"> <br>
+                <span class="error" id="emailerror"></span> <br>
+        <input type="number" name="number" id="number" placeholder="Phone"> <br>
+                <span class="error" id="numbererror"></span> <br>
+        <textarea name="message" id="message" placeholder="Message"></textarea><br>
+        <button type="submit" class="btn btn-secondary">Submit</button>
+    </form>
+    <script src="./emailvalid.js"></script>
+            </div> <br><br>
+            <a href="./project.html" class="btn btn-light btn-lg">Home</a>
+        </div>
+    </section>
+        <section class="foot container-fluid">
+        <footer>
+            <div class="container text-center">
+                <div class="row align-items-start">
+                    <div class="col">
+                        <ul class="line">
+
+                            <li><a href=""><i class="fa-brands fa-instagram"></i></a></li>
+                            <li><a href=""><i class="fa-brands fa-facebook"></i></a></li>
+                            <li><a href=""><i class="fa-brands fa-twitter"></i></a></li>
+                            <li><a href=""><i class="fa-brands fa-whatsapp"></i></a></li>
+                        </ul>
+
+
+                    </div>
+                    <div class="colt">
+                        <ul>
+                            <li><a href="./project.html">Home</a></li>
+                            <li><a href="./contact.html">Contact us</a></li>
+                            <li><a href="./about.html">About us</a></li>
+                        </ul>
+                        <ul class="linetwo">
+                            <li><a href="">Email us:planthub@gmail.com</a></li>
+                            <li><a href="">Mobile:+91 9845326071</a></li>
+                            <br>
+                            <li><a href=""><i class="fa-regular fa-copyright"></i> PlantHub - All Rights Reserved</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </section>
+    <script src="./contact.js"></script>
+</body>
+</html>

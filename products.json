@@ -1,0 +1,238 @@
+{
+  "products": [
+    {
+      "indoor": [
+        {
+          "title": "Snake Plant - S",
+          "price": 99.00,
+          "thumbnail": "./images/indoor1.png"
+        },
+        {
+          "title": "Golden Money Plant",
+          "price": 220.00,
+          "thumbnail": "./images/indoor2.png"
+        },
+        {
+          "title": "Monstera Deliciosa Plant - XL",
+          "price": 2999.00,
+          "thumbnail": "./images/indoor3.webp"
+        },
+        {
+          "title": "Monstera Broken Heart Plant",
+          "price": 520.00,
+          "thumbnail": "./images/indoor4.png"
+        },
+        {
+          "title": "ZZ Plant - XL",
+          "price": 2999.00,
+          "thumbnail": "./images/indoor5.webp"
+        },
+        {
+          "title": "Pink syngonium Plant",
+          "price": 520.00,
+          "thumbnail": "./images/indoor6.png"
+        },
+        {
+          "title": "Aglaonema Snow White Plant",
+          "price": 849.00,
+          "thumbnail": "./images/indoor7.webp"
+        },
+        {
+          "title": "Sleeping Pothos Sapling",
+          "price": 349.00,
+          "thumbnail": "./images/indoor8.png"
+        }
+        
+    ],
+  "cactus": [
+        {
+          "title": "Red Camfire",
+          "price": 299.00,
+          "thumbnail": "./images/succ1.png"
+        },
+        {
+          "title": "Graptosedum Alpenglow",
+          "price": 199.00,
+          "thumbnail": "./images/succ2.png"
+        },
+        {
+          "title": "Christmas Cactus",
+          "price": 1999.00,
+          "thumbnail": "./images/succ3.webp"
+        },
+        {
+          "title": "Peanut Cactus",
+          "price": 2500.00,
+          "thumbnail": "./images/succ4.png"
+        }
+    ],
+      "hanging": [
+        {
+          "title": "Philodendron Broken Heart",
+          "price":1199.00,
+          "thumbnail": "./images/hang1.webp"
+        },
+        {
+          "title": "Senecio citriformisis",
+          "price": 149.00,
+          "thumbnail": "./images/hang2.png"
+        },
+        {
+          "title": "Sedum Golden",
+          "price": 999.00,
+          "thumbnail": "./images/hang3.webp"
+        },
+        {
+          "title": "Peperomia Variegated Creeper",
+          "price": 899.00,
+          "thumbnail": "./images/hang4.webp"
+        }
+    ],
+    "ceramic":[
+      {
+          "title": "Tranquil Tales Ceramic Planter",
+          "price": 3200.00,
+          "thumbnail": "./images/cera1.webp"
+        },
+        {
+          "title": "Echoing Eternity Ceramic",
+          "price": 1850.00,
+          "thumbnail": "./images/cera2.webp"
+        },
+        {
+          "title": "Frosted Ceramic Pot",
+          "price": 560.00,
+          "thumbnail": "./images/cera3.webp"
+        },
+        {
+          "title": "Tulip Fantasy Ceramic Planter",
+          "price": 842.00,
+          "thumbnail": "./images/cera4.webp"
+        }
+        
+
+      
+    ],
+    "plastic":[
+      {
+          "title": "Assorted Self Watering",
+          "price": 300.00,
+          "thumbnail": "./images/self1.png"
+        },
+        {
+          "title": "Green self watering",
+          "price": 200.00,
+          "thumbnail": "./images/self2.png"
+        },
+        {
+          "title": "Plastic",
+          "price": 100.00,
+          "thumbnail": "./images/plastic1.png"
+        },
+        {
+          "title": "Plastic",
+          "price": 200.00,
+          "thumbnail": "./images/plastic2.png"
+        }
+        
+
+      
+    ],
+    "hangpot":[
+      {
+          "title": "Macrame Two Layer",
+          "price": 500.00,
+          "thumbnail": "./images/tray1.webp"
+        },
+        {
+          "title": "Hanging Ceramic",
+          "price": 1500.00,
+          "thumbnail": "./images/tray2.webp"
+        },
+        {
+          "title": "Metal Hanging",
+          "price": 1000.00,
+          "thumbnail": "./images/tray3.png"
+        },
+        {
+          "title": "Microgreen Tray",
+          "price": 200.00,
+          "thumbnail": "./images/tray4.webp"
+        }
+        
+      
+    ],
+    "miniatures":[
+      {
+          "title": "Tree",
+          "price": 50.00,
+          "thumbnail": "./images/mini1.png"
+        },
+        {
+          "title": "Mushroom",
+          "price": 60.00,
+          "thumbnail": "./images/mini2.png"
+        },
+        {
+          "title": "Combo1",
+          "price": 300.00,
+          "thumbnail": "./images/mini3.jpg"
+        },
+        {
+          "title": "Combo2",
+          "price": 400.00,
+          "thumbnail": "./images/mini4.jpg"
+        }
+    ],
+    "pebbles":[
+      {
+          "title": "Black",
+          "price": 2500.00,
+          "thumbnail": "./images/pebbles12.webp"
+        },
+        {
+          "title": "Brown",
+          "price": 2000.00,
+          "thumbnail": "./images/pebbles22.webp"
+        },
+        {
+          "title": "Yellow",
+          "price": 1800.00,
+          "thumbnail": "./images/pebbles32.webp"
+        },
+        {
+          "title": "Multi-color",
+          "price": 3000.00,
+          "thumbnail": "./images/pebbles42.webp"
+        }
+
+    ],
+    "stand":[
+      {
+          "title": "Pyramid Wooden Stand",
+          "price": 6000.00,
+          "thumbnail": "./images/stand1.webp"
+        },
+        {
+          "title": "Metal",
+          "price": 4000.00,
+          "thumbnail": "./images/stand2.webp"
+        },
+        {
+          "title": "Wooden",
+          "price": 4500.00,
+          "thumbnail": "./images/stand3.webp"
+        },
+        {
+          "title": "Metal",
+          "price": 3000.00,
+          "thumbnail": "./images/stand4.jpg"
+        }
+        
+
+    ]
+
+}
+
+  ]
+}
